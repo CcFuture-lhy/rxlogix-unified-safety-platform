@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="ja" data-base="..">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>統合安全性プラットフォーム | RxLogix</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 29,9.5 29,22.5 16,30 3,22.5 3,9.5' fill='%23172E48'/%3E%3Cpolygon points='16,2 29,9.5 16,17 3,9.5' fill='%23E96D28'/%3E%3Ccircle cx='16' cy='17' r='3.5' fill='%23FFFFFF'/%3E%3C/svg%3E">
+  <meta name="description" content="症例管理、定期報告、シグナル検出、統制されたAIを単一基盤で統合するファーマコビジランス・プラットフォーム。">
+  <link rel="canonical" href="https://ccfuture-lhy.github.io/rxlogix-unified-safety-platform/ja/">
+  <link rel="alternate" hreflang="en" href="https://ccfuture-lhy.github.io/rxlogix-unified-safety-platform/">
+  <link rel="alternate" hreflang="ja" href="https://ccfuture-lhy.github.io/rxlogix-unified-safety-platform/ja/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Noto+Sans+JP:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "RxLogix", "url": "https://ccfuture-lhy.github.io/rxlogix-unified-safety-platform", "description": "Unified AI-native pharmacovigilance and drug safety software platform."}</script>
+</head>
+<body>
+  
+    <a class="skip-link" href="#main-content">メインコンテンツへスキップ</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-logo" href="../ja/" aria-label="RxLogix Home">
+          <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><polygon points="16,2 29,9.5 29,22.5 16,30 3,22.5 3,9.5" fill="#172E48"/><polygon points="16,2 29,9.5 16,17 3,9.5" fill="#E96D28"/><polygon points="16,17 29,9.5 29,22.5 16,30" fill="#23456B"/><circle cx="16" cy="17" r="3.2" fill="#FFFFFF"/></svg>
+          <span class="brand-wordmark"><span class="rx">Rx</span><span class="logix">Logix</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <div class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-platform">プラットフォーム<svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-solutions">ソリューション<svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-pvone">PVOne.AI<svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-interact">インタラクト<svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="nav-item">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-company">企業情報<svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </nav>
+        <div class="header-utils">
+          <a class="util-btn hide-mobile" href="../ja/site-search/" aria-label="サイト内検索">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+            <span>サイト内検索</span>
+          </a>
+          <a class="util-btn hide-mobile" href="../" lang="en">English</a>
+          <a class="btn btn-primary btn-demo-header" href="../ja/request-a-demo/">デモを依頼</a>
+          <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      
+    <div id="menu-platform" class="nav-panel" hidden role="region" aria-label="Platform menu">
+      <div class="nav-panel-lead">
+        <strong>プラットフォーム（3つのコア製品・14モジュール）</strong>
+        <span>2クリックですべての製品ページへ直接アクセス</span>
+      </div>
+      <div class="mega-grid-4">
+        <div>
+          <p class="mega-col-title">Manage cases (4)</p>
+          <ul class="mega-list"><li><a class="mega-link core-item" href="../platform/pv-case-management/">PV Case Management<small>Manage cases</small></a></li><li><a class="mega-link" href="../platform/pv-triage/">PV Triage<small>Prioritize intake</small></a></li><li><a class="mega-link" href="../platform/pv-gateway/">PV Gateway<small>Exchange safety data</small></a></li><li><a class="mega-link" href="../platform/pv-portal/">PV Portal<small>Collect follow-up data</small></a></li></ul>
+        </div>
+        <div>
+          <p class="mega-col-title">Prepare reports (5)</p>
+          <ul class="mega-list"><li><a class="mega-link core-item" href="../platform/pv-reports/">PV Reports<small>Prepare reports</small></a></li><li><a class="mega-link" href="../platform/pv-central/">PV Central<small>Oversee operations</small></a></li><li><a class="mega-link" href="../platform/pv-quality/">PV Quality<small>Trace quality issues</small></a></li><li><a class="mega-link" href="../platform/pv-publisher/">PV Publisher<small>Author and publish reports</small></a></li><li><a class="mega-link" href="../platform/pv-agreements/">PV Agreements<small>Manage partner obligations</small></a></li></ul>
+        </div>
+        <div>
+          <p class="mega-col-title">Detect signals (4)</p>
+          <ul class="mega-list"><li><a class="mega-link core-item" href="../platform/pv-signal/">PV Signal<small>Detect signals</small></a></li><li><a class="mega-link" href="../platform/pv-risk-manager/">PV Risk Manager<small>Manage product risks</small></a></li><li><a class="mega-link" href="../platform/pv-analytics/">PV Analytics<small>Analyze safety trends</small></a></li><li><a class="mega-link" href="../platform/pv-clinical/">PV Clinical<small>Review clinical trial safety</small></a></li></ul>
+        </div>
+        <div>
+          <p class="mega-col-title">Shared data (1)</p>
+          <ul class="mega-list"><li><a class="mega-link" href="../platform/pv-datahub/">PV DataHub<small>Unify safety data</small></a></li></ul>
+          <p class="mega-col-title" style="margin-top:16px">Business value</p>
+          <ul class="mega-list">
+            <li><a class="mega-link" href="../why-rxlogix/">Why RxLogix</a></li>
+            <li><a class="mega-link" href="../build-vs-buy/">Build vs. Buy</a></li>
+            <li><a class="mega-link" href="../ownership-costs/">Ownership Costs &amp; TCO</a></li>
+            <li><a class="mega-link" href="../roi/">ROI &amp; Business Case</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mega-footer">
+        <a href="../ja/platform/">Explore all 14 modules</a>
+        <a href="../platform/architecture/">Unified architecture diagram</a>
+        <a href="../regulatory-adoption/">Regulatory adoption</a>
+        <a href="../innovation/">Innovation &amp; releases</a>
+        <a href="../trust/">Trust Center</a>
+      </div>
+    </div>
+      
+    <div id="menu-solutions" class="nav-panel" hidden role="region" aria-label="Solutions menu">
+      <div class="nav-panel-lead">
+        <strong>ソリューション（8つの安全性・メディカル領域）</strong>
+        <span>業務領域から最適な製品と活用例を確認</span>
+      </div>
+      <div class="mega-grid-4">
+        <a class="mega-link" href="../solutions/human-health/">Human Health<small>Manage human adverse events end to end</small></a><a class="mega-link" href="../solutions/animal-health/">Animal Health<small>Track veterinary safety reports by species</small></a><a class="mega-link" href="../solutions/medical-devices/">Medical Devices<small>Triage device malfunctions and incidents</small></a><a class="mega-link" href="../solutions/cosmetovigilance/">Cosmetovigilance<small>Detect emerging consumer skin reactions</small></a><a class="mega-link" href="../solutions/product-safety-complaints/">Product Safety &amp; Complaints<small>Investigate quality defects linked to safety</small></a><a class="mega-link" href="../solutions/medical-affairs/">Medical Affairs<small>Answer complex scientific evidence questions</small></a><a class="mega-link" href="../solutions/medical-inquiries/">Medical Inquiries<small>Respond to inquiries and screen safety clues</small></a><a class="mega-link" href="../solutions/medication-errors/">Medication Errors<small>Track dosing errors and prevent recurrence</small></a>
+      </div>
+      <div class="mega-footer">
+        <a href="../ja/solutions/">Browse all 8 domains &amp; product filter</a>
+      </div>
+    </div>
+      
+    <div id="menu-pvone" class="nav-panel" hidden role="region" aria-label="PVOne.AI menu">
+      <div class="nav-panel-lead">
+        <strong>PVOne.AI — One governed intelligence layer across all 3 product suites</strong>
+        <span>Explainable AI suggestions paired with mandatory human safety review.</span>
+      </div>
+      <div class="mega-grid-3">
+        <a class="mega-link core-item" href="../ja/pvone-ai/">PVOne.AI Overview<small>How one AI layer powers cases, reporting, and signals</small></a>
+        <a class="mega-link" href="../pvone-ai/agents/">AI Agent Directory<small>Filter approved agents by workflow, trigger, and review gate</small></a>
+        <a class="mega-link" href="../pvone-ai/governance/">AI Governance &amp; Decision History<small>Trace input, suggestion, confidence score, edit, and outcome</small></a>
+      </div>
+    </div>
+      
+    <div id="menu-interact" class="nav-panel" hidden role="region" aria-label="Interact menu">
+      <div class="nav-panel-lead">
+        <strong>インタラクト（ウェビナー・事例・イベント・資料）</strong>
+        <span>コンテンツ種別からすぐに検索・視聴</span>
+      </div>
+      <div class="mega-grid-4">
+        <a class="mega-link core-item" href="../webinars/">Webinars<small>Upcoming live sessions &amp; captioned replays</small></a>
+        <a class="mega-link core-item" href="../case-studies/">Case Studies<small>Measured customer safety outcomes</small></a>
+        <a class="mega-link core-item" href="../events/">Events<small>Upcoming global conferences &amp; archives</small></a>
+        <a class="mega-link core-item" href="../podcasts/">Podcasts<small>Safety science interviews with transcripts</small></a>
+        <a class="mega-link" href="../insights/">Insights<small>Architecture &amp; regulatory articles</small></a>
+        <a class="mega-link" href="../publications/">Publications<small>Downloadable guides and whitepapers</small></a>
+        <a class="mega-link" href="../news/">News<small>Product releases and announcements</small></a>
+        <a class="mega-link" href="../interact/">All Interact Resources<small>Filter by format, product, and domain</small></a>
+      </div>
+    </div>
+      
+    <div id="menu-company" class="nav-panel" hidden role="region" aria-label="Company menu">
+      <div class="nav-panel-lead">
+        <strong>企業情報</strong>
+        <span>Dedicated routing for sales, support, careers, partners, and safety reporting.</span>
+      </div>
+      <div class="mega-grid-3">
+        <a class="mega-link" href="../company/">About RxLogix<small>Purpose, milestones, and global footprint</small></a>
+        <a class="mega-link" href="../leadership/">Leadership<small>Executive profiles and biographies</small></a>
+        <a class="mega-link" href="../locations/">Locations<small>US, Europe, Japan, and India offices</small></a>
+        <a class="mega-link" href="../careers/">Careers<small>Open roles by location and team</small></a>
+        <a class="mega-link" href="../partners/">Partners<small>Alliance options and dedicated partner queue</small></a>
+        <a class="mega-link" href="../contact/">Contact<small>Dedicated routing by inquiry purpose</small></a>
+      </div>
+    </div>
+      
+    <div id="mobile-drawer" class="mobile-drawer" hidden aria-label="Mobile navigation">
+      <div class="mobile-group">
+        <p class="mobile-group-title">Manage cases (4)</p>
+        <div class="mobile-links-grid"><a class="mobile-link core-item" href="../platform/pv-case-management/">PV Case Management</a><a class="mobile-link" href="../platform/pv-triage/">PV Triage</a><a class="mobile-link" href="../platform/pv-gateway/">PV Gateway</a><a class="mobile-link" href="../platform/pv-portal/">PV Portal</a></div>
+      </div>
+      <div class="mobile-group">
+        <p class="mobile-group-title">Prepare reports (5)</p>
+        <div class="mobile-links-grid"><a class="mobile-link core-item" href="../platform/pv-reports/">PV Reports</a><a class="mobile-link" href="../platform/pv-central/">PV Central</a><a class="mobile-link" href="../platform/pv-quality/">PV Quality</a><a class="mobile-link" href="../platform/pv-publisher/">PV Publisher</a><a class="mobile-link" href="../platform/pv-agreements/">PV Agreements</a></div>
+      </div>
+      <div class="mobile-group">
+        <p class="mobile-group-title">Detect signals &amp; Shared data (5)</p>
+        <div class="mobile-links-grid"><a class="mobile-link core-item" href="../platform/pv-signal/">PV Signal</a><a class="mobile-link" href="../platform/pv-risk-manager/">PV Risk Manager</a><a class="mobile-link" href="../platform/pv-analytics/">PV Analytics</a><a class="mobile-link" href="../platform/pv-clinical/">PV Clinical</a><a class="mobile-link" href="../platform/pv-datahub/">PV DataHub</a></div>
+      </div>
+      <div class="mobile-group">
+        <p class="mobile-group-title">Solutions, PVOne.AI, Interact &amp; Company</p>
+        <div class="mobile-links-grid">
+          <a class="mobile-link" href="../platform/">Platform Overview</a>
+          <a class="mobile-link" href="../platform/architecture/">Architecture</a>
+          <a class="mobile-link" href="../solutions/">Solutions (8 Domains)</a>
+          <a class="mobile-link" href="../pvone-ai/">PVOne.AI</a>
+          <a class="mobile-link" href="../webinars/">Webinars</a>
+          <a class="mobile-link" href="../case-studies/">Case Studies</a>
+          <a class="mobile-link" href="../interact/">All Interact</a>
+          <a class="mobile-link" href="../why-rxlogix/">Why RxLogix</a>
+          <a class="mobile-link" href="../trust/">Trust Center</a>
+          <a class="mobile-link" href="../company/">Company</a>
+          <a class="mobile-link" href="../ja/site-search/">サイト内検索</a>
+          <a class="mobile-link" href="../">English</a>
+        </div>
+      </div>
+    </div>
+    </header>
+  
+  <main id="main-content">
+    
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <h1>医薬品を創るあなたへ。私たちは医薬品の安全性を支えます。</h1>
+          <p class="hero-lead">症例管理、定期報告、シグナル検出、統制されたAIを単一基盤で統合するファーマコビジランス・プラットフォーム。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="../ja/platform/">プラットフォームを見る</a>
+            <button type="button" class="btn btn-secondary" data-open-modal="brand-film-modal">ブランド映像を再生</button>
+          </div>
+          <div class="hero-trust-line" aria-label="Platform highlights">
+            <span>ICH E2B(R3) Native</span>
+            <span>21 CFR Part 11 &amp; Annex 11</span>
+            <span>English &amp; 日本語 Ready</span>
+          </div>
+        </div>
+        <div class="blueprint-stage" aria-label="Interactive Unified Safety Platform blueprint">
+          <div class="blueprint-header">
+            <span>RxLogix Unified Safety Platform</span>
+            <span class="blueprint-pill">One Platform. One Truth.</span>
+          </div>
+          <a class="blueprint-ai-bar" href="../ja/pvone-ai/">
+            <strong>PVOne.AI — 1 Governed Intelligence Layer</strong>
+            <span>Human-in-the-loop audit trail</span>
+          </a>
+          <div class="blueprint-cols">
+            <a class="blueprint-card" href="../platform/pv-case-management/">
+              <div class="bp-task">Manage cases</div>
+              <div class="bp-name">PV Case Management</div>
+              <div class="bp-mods">PV Triage · PV Gateway · PV Portal</div>
+            </a>
+            <a class="blueprint-card" href="../platform/pv-reports/">
+              <div class="bp-task">Prepare reports</div>
+              <div class="bp-name">PV Reports</div>
+              <div class="bp-mods">PV Central · PV Quality · PV Publisher · PV Agreements</div>
+            </a>
+            <a class="blueprint-card" href="../platform/pv-signal/">
+              <div class="bp-task">Detect signals</div>
+              <div class="bp-name">PV Signal</div>
+              <div class="bp-mods">PV Risk Manager · PV Analytics · PV Clinical</div>
+            </a>
+          </div>
+          <a class="blueprint-datahub" href="../platform/pv-datahub/">
+            <strong>PV DataHub — Shared Governed Data Foundation</strong>
+            <span>Zero ETL duplication across all 14 modules</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="equation-section" aria-label="Platform architecture equation">
+      <div class="container">
+        <div class="equation-grid">
+          <a class="eq-tile" href="../ja/platform/#core-products">
+            <span class="eq-top"><span class="eq-num">3</span><span class="eq-label">コア製品</span></span>
+            <span class="eq-hint">症例管理・報告・シグナル</span>
+          </a><span class="eq-op" aria-hidden="true">×</span>
+          <a class="eq-tile" href="../ja/platform/">
+            <span class="eq-top"><span class="eq-num">14</span><span class="eq-label">連携モジュール</span></span>
+            <span class="eq-hint">全モジュール一覧</span>
+          </a><span class="eq-op" aria-hidden="true">×</span>
+          <a class="eq-tile" href="../ja/solutions/">
+            <span class="eq-top"><span class="eq-num">8</span><span class="eq-label">専門領域</span></span>
+            <span class="eq-hint">安全性・メディカル活用例</span>
+          </a><span class="eq-op" aria-hidden="true">×</span>
+          <a class="eq-tile" href="../ja/pvone-ai/">
+            <span class="eq-top"><span class="eq-num">1</span><span class="eq-label">インテリジェンス層</span></span>
+            <span class="eq-hint">PVOne.AI ヒューマン・イン・ザ・ループ</span>
+          </a></div>
+      </div>
+    </section>
+
+    <section class="section" id="core-products">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>業務タスクから始める3つのコア製品</h2>
+            <p class="section-intro">症例管理・定期報告・シグナル検出の3製品を単一データ基盤で統合します。</p>
+          </div>
+          <a class="btn btn-subtle" href="../ja/platform/">14モジュール一覧を見る</a>
+        </div>
+        <div class="core-grid">
+          <a class="core-card" href="../platform/pv-case-management/">
+            <div class="core-visual"><svg viewBox="0 0 320 132" width="100%" height="132" role="img" aria-label="Synthetic PV Case Management timeline showing intake, follow-up, and E2B submission"><rect x="4" y="8" width="312" height="116" rx="8" fill="#FFFFFF" stroke="#D8E2EC"/><rect x="16" y="20" width="90" height="24" rx="4" fill="#EBF1F7"/><text x="26" y="36" font-size="10" font-weight="700" fill="#172E48" font-family="sans-serif">1. Receipt</text><rect x="116" y="20" width="90" height="24" rx="4" fill="#FFF4EC" stroke="#E96D28"/><text x="126" y="36" font-size="10" font-weight="700" fill="#C85314" font-family="sans-serif">2. Follow-up</text><rect x="216" y="20" width="88" height="24" rx="4" fill="#EBF7F1"/><text x="226" y="36" font-size="10" font-weight="700" fill="#186F4B" font-family="sans-serif">3. E2B Lock</text><rect x="16" y="56" width="288" height="24" rx="4" fill="#F4F7FA"/><text x="24" y="72" font-size="10" fill="#33475B" font-family="monospace">SYN-2026-4102  |  Serious  |  15-Day Clock  |  MedDRA Verified</text><rect x="16" y="90" width="180" height="10" rx="5" fill="#DCE5EF"/><rect x="16" y="90" width="142" height="10" rx="5" fill="#E96D28"/><text x="206" y="99" font-size="10" font-weight="700" fill="#172E48" font-family="sans-serif">Audit Trail 100%</text></svg></div>
+            <div class="core-body">
+              <span class="core-task">症例を管理する</span>
+              <h3>PV Case Management</h3>
+              <p>有害事象の受付からフォローアップ、PMDA/ICH E2B(R3)報告までを一貫管理。</p>
+              <span class="core-link-text">製品詳細を見る</span>
+            </div>
+          </a>
+          <a class="core-card" href="../platform/pv-reports/">
+            <div class="core-visual"><svg viewBox="0 0 320 132" width="100%" height="132" role="img" aria-label="Synthetic PV Reports dashboard showing PBRER summary bars and ad hoc query"><rect x="4" y="8" width="312" height="116" rx="8" fill="#FFFFFF" stroke="#D8E2EC"/><text x="18" y="29" font-size="10.5" font-weight="700" fill="#172E48" font-family="sans-serif">PBRER Interval Summary (Synthetic)</text><rect x="222" y="16" width="82" height="18" rx="9" fill="#EBF7F1"/><text x="232" y="28" font-size="9.5" font-weight="700" fill="#186F4B" font-family="sans-serif">DataHub Live</text><rect x="22" y="84" width="36" height="28" rx="3" fill="#B9C8D8"/><text x="31" y="79" font-size="9" fill="#33475B" font-family="monospace">18</text><rect x="74" y="68" width="36" height="44" rx="3" fill="#6EA7D4"/><text x="83" y="63" font-size="9" fill="#33475B" font-family="monospace">29</text><rect x="126" y="54" width="36" height="58" rx="3" fill="#172E48"/><text x="135" y="49" font-size="9" fill="#172E48" font-family="monospace">41</text><rect x="178" y="62" width="36" height="50" rx="3" fill="#E96D28"/><text x="187" y="57" font-size="9" font-weight="700" fill="#C85314" font-family="monospace">34</text><rect x="230" y="48" width="74" height="64" rx="5" fill="#F4F7FA" stroke="#D8E2EC"/><text x="238" y="66" font-size="9" font-weight="700" fill="#172E48" font-family="sans-serif">Outputs</text><text x="238" y="82" font-size="9" fill="#33475B" font-family="sans-serif">PBRER PDF</text><text x="238" y="96" font-size="9" fill="#33475B" font-family="sans-serif">Ad Hoc CSV</text></svg></div>
+            <div class="core-body">
+              <span class="core-task">報告書を作成する</span>
+              <h3>PV Reports</h3>
+              <p>J-PSUR・PBRER・DSURや随時集計を統制データから直接生成。</p>
+              <span class="core-link-text">製品詳細を見る</span>
+            </div>
+          </a>
+          <a class="core-card" href="../platform/pv-signal/">
+            <div class="core-visual"><svg viewBox="0 0 320 132" width="100%" height="132" role="img" aria-label="Synthetic PV Signal disproportionality alert chart showing PRR threshold and disposition"><rect x="4" y="8" width="312" height="116" rx="8" fill="#FFFFFF" stroke="#D8E2EC"/><line x1="22" y1="54" x2="298" y2="54" stroke="#E96D28" stroke-dasharray="4 3" stroke-width="1.5"/><text x="22" y="28" font-size="10.5" font-weight="700" fill="#172E48" font-family="sans-serif">Disproportionality Monitor (PRR / EBGM)</text><text x="222" y="49" font-size="9" font-weight="700" fill="#C85314" font-family="sans-serif">Alert Threshold</text><circle cx="48" cy="86" r="6" fill="#6EA7D4"/><circle cx="88" cy="76" r="7" fill="#6EA7D4"/><circle cx="132" cy="92" r="5" fill="#6EA7D4"/><circle cx="176" cy="68" r="7" fill="#172E48"/><circle cx="228" cy="36" r="10" fill="#E96D28"/><text x="244" y="40" font-size="9.5" font-weight="700" fill="#172E48" font-family="monospace">SIG-442 (PRR 3.42)</text><rect x="22" y="102" width="276" height="14" rx="3" fill="#F4F7FA"/><text x="28" y="112" font-size="9" fill="#172E48" font-family="sans-serif">14 supporting cases  |  Disposition: Validated Signal</text></svg></div>
+            <div class="core-body">
+              <span class="core-task">シグナルを検出する</span>
+              <h3>PV Signal</h3>
+              <p>グローバル情報源から安全性シグナルを早期検出し、評価履歴を完全保存。</p>
+              <span class="core-link-text">製品詳細を見る</span>
+            </div>
+          </a></div>
+      </div>
+    </section>
+
+    <section class="section section-surface" id="domains">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>8つの安全性・メディカル専門領域</h2>
+            <p class="section-intro">医薬品から動物用医薬品、医療機器、化粧品、メディカルインフォメーションまで、共通基盤で安全性業務を支援します。</p>
+          </div>
+          <a class="btn btn-subtle" href="../ja/solutions/">全領域を比較</a>
+        </div>
+        <div class="domains-grid"><a class="domain-tile" href="../solutions/human-health/"><span class="domain-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></span><span>ヒト用医薬品 (Human Health)</span></a><a class="domain-tile" href="../solutions/animal-health/"><span class="domain-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="1.8"/><circle cx="16" cy="9" r="1.8"/><circle cx="6" cy="14" r="1.6"/><circle cx="18" cy="14" r="1.6"/><path d="M9 17.5c1-1.5 5-1.5 6 0 1 1.5-.5 3-3 3s-4-1.5-3-3z"/></svg></span><span>動物用医薬品 (Animal Health)</span></a><a class="domain-tile" href="../solutions/medical-devices/"><span class="domain-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2"/><path d="M9 9h6M9 13h6M12 16v.01"/></svg></span><span>医療機器 (Medical Devices)</span></a><a class="domain-tile" href="../solutions/cosmetovigilance/"><span class="domain-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2.5 4 6 6.5 6 11a6 6 0 1 1-12 0c0-4.5 3.5-7 6-11z"/></svg></span><span>化粧品安全性 (Cosmetovigilance)</span></a><a class="domain-tile" href="../solutions/product-safety-complaints/"><span class="domain-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8.5-8 9.5-4.5-1-8-4.5-8-9.5V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span><span>製品品質・苦情 (Product Safety)</span></a><a class="domain-tile" href="../solutions/medical-affairs/"><span class="domain-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M7 15v-5M12 15V7M17 15v-3"/></svg></span><span>メディカルアフェアーズ (Medical Affairs)</span></a><a class="domain-tile" href="../solutions/medical-inquiries/"><span class="domain-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-11 6.6L4 19l1-4.5A7.5 7.5 0 1 1 20 11.5z"/><path d="M9.5 10a2.5 2.5 0 0 1 4.5 1.5c0 1.5-2 1.8-2 3"/></svg></span><span>医学情報照会 (Medical Inquiries)</span></a><a class="domain-tile" href="../solutions/medication-errors/"><span class="domain-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="8" rx="4" transform="rotate(-35 12 12)"/><path d="M9.5 9.5l5 5"/></svg></span><span>投薬過誤 (Medication Errors)</span></a></div>
+      </div>
+    </section>
+
+    <section class="section" id="ai-governance">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>PVOne.AI：AIの提案と、専門家による最終判断を明確に分離</h2>
+            <p class="section-intro">AIはMedDRA候補と信頼度を提示し、安全性評価者の確認・修正・承認をすべて監査証跡として記録します。</p>
+          </div>
+          <a class="btn btn-subtle" href="../pvone-ai/governance/">監査証跡の詳細を見る</a>
+        </div>
+        <div class="ai-split-grid">
+          <div class="ai-pane ai-pane-suggestion">
+            <span class="pane-badge pane-badge-ai">AI Suggestion (Unverified Draft)</span>
+            <h3>MedDRA Coding Proposal</h3>
+            <p style="font-size:0.9rem;margin-bottom:8px">Source text: "Patient developed jaundice with ALT 6x ULN 10 days after starting Therapy X."</p>
+            <dl class="kv-list">
+              <div class="kv-row"><dt>Proposed Term</dt><dd>Hepatotoxicity (PT)</dd></div>
+              <div class="kv-row"><dt>Confidence Score</dt><dd class="mono">96.4%</dd></div>
+              <div class="kv-row"><dt>Model Version</dt><dd class="mono">PVOne-MedDRA-v4.2</dd></div>
+            </dl>
+          </div>
+          <div class="ai-arrow-col" aria-hidden="true">Reviewer Gate →</div>
+          <div class="ai-pane ai-pane-decision">
+            <span class="pane-badge pane-badge-human">Reviewer Decision (Signed Record)</span>
+            <h3>Verified Medical Outcome</h3>
+            <p style="font-size:0.9rem;margin-bottom:8px">Reviewer refined specificity to match clinical laboratory criteria before case lock.</p>
+            <dl class="kv-list">
+              <div class="kv-row"><dt>Final Recorded Term</dt><dd>Drug-induced liver injury (PT)</dd></div>
+              <div class="kv-row"><dt>Decision Maker</dt><dd>Dr. M. Patel (Medical Reviewer)</dd></div>
+              <div class="kv-row"><dt>Audit Record</dt><dd class="mono">#AUD-2026-8841 • Signed</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-surface" id="business-value">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>検証済みの導入効果</h2>
+            <p class="section-intro">すべての指標には対象範囲と根拠資料へのリンクを明記しています。</p>
+          </div>
+          <a class="btn btn-subtle" href="../why-rxlogix/">導入価値とTCO試算</a>
+        </div>
+        <div class="grid-3">
+          
+          <article class="card">
+            <div><span class="metric-val">60%</span><span class="metric-unit">Faster</span></div>
+            <h3 style="margin-top:8px">Signal identification turnaround</h3>
+            <p class="metric-scope">Scope: Post-marketing surveillance teams using unified PV Signal &amp; PV DataHub (2025 customer cohort).</p>
+            <a href="../case-studies/#cs-global-signal" style="font-weight:700">Read signal case study</a>
+          </article>
+          <article class="card">
+            <div><span class="metric-val">50%</span><span class="metric-unit">Less effort</span></div>
+            <h3 style="margin-top:8px">Aggregate &amp; compliance reporting</h3>
+            <p class="metric-scope">Scope: Multi-region PBRER/DSUR cycles moving from legacy spreadsheets to PV Reports &amp; PV Central.</p>
+            <a href="../case-studies/#cs-enterprise-reporting" style="font-weight:700">Read reporting case study</a>
+          </article>
+          <article class="card">
+            <div><span class="metric-val">99.8%</span><span class="metric-unit">First-pass</span></div>
+            <h3 style="margin-top:8px">Electronic E2B(R3) acceptance</h3>
+            <p class="metric-scope">Scope: Automated global health authority submissions processed via PV Gateway.</p>
+            <a href="../roi/" style="font-weight:700">View ROI methodology</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="global-trust">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>グローバル規制準拠とセキュリティ認証</h2>
+            <p class="section-intro">最新の認証スコープと規制当局向け導入実績をトラストセンターで公開しています。</p>
+          </div>
+          <a class="btn btn-subtle" href="../trust/">トラストセンター</a>
+        </div>
+        <div class="grid-4">
+          
+          <article class="card">
+            <span class="tag-chip">Regulator Reference</span>
+            <h3>Global Health Authorities</h3>
+            <p style="font-size:0.88rem;flex:1">Authorized regulatory deployments for PV Reports &amp; PV Signal (no endorsement implied).</p>
+            <a href="../regulatory-adoption/" style="font-weight:700">Inspect details</a>
+          </article>
+          <article class="card">
+            <span class="tag-chip">Certification</span>
+            <h3>ISO/IEC 27001:2022</h3>
+            <p style="font-size:0.88rem;flex:1">Information Security Management • Valid through Dec 2027</p>
+            <a href="../trust/" style="font-weight:700">Inspect details</a>
+          </article>
+          <article class="card">
+            <span class="tag-chip">Certification</span>
+            <h3>SOC 2 Type II</h3>
+            <p style="font-size:0.88rem;flex:1">Security, Availability &amp; Confidentiality • Audited annually</p>
+            <a href="../trust/" style="font-weight:700">Inspect details</a>
+          </article>
+          <article class="card">
+            <span class="tag-chip">Compliance</span>
+            <h3>21 CFR Part 11 &amp; EU Annex 11</h3>
+            <p style="font-size:0.88rem;flex:1">Validated GxP electronic records, audit trails, and e-signatures</p>
+            <a href="../trust/" style="font-weight:700">Inspect details</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-surface" id="success-story">
+      <div class="container">
+        <div class="story-banner">
+          <div>
+            <span class="tag-chip" style="background:rgba(233,109,40,0.22);color:#FFD5BA">Customer Case Study</span>
+            <h2>Top-20 Biopharma Cuts Signal Validation Turnaround by 60%</h2>
+            <p>Consolidated three disconnected statistical tools onto PV Signal and PV DataHub across 48 marketed therapies in 16 weeks with zero inspection findings.</p>
+            <a class="btn btn-primary" href="../case-studies/#cs-global-signal">Read complete case study</a>
+          </div>
+          <div class="story-stat-box">
+            <div style="font-family:var(--font-mono);font-size:2.4rem;font-weight:800;color:#FFFFFF">60% faster</div>
+            <p style="font-size:0.88rem;margin:6px 0 0;color:#DCE6F2">Measured across 48 marketed therapies over 12 months. Anonymous enterprise attribution verified with full GVP Module IX auditability.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="whats-new">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>最新アップデート・イベント</h2>
+            <p class="section-intro">最新の製品リリース、ウェビナー、国際学会の出展情報をご覧いただけます。</p>
+          </div>
+          <a class="btn btn-subtle" href="../interact/">Interact一覧へ</a>
+        </div>
+        <div class="grid-3">
+          
+          <article class="card">
+            <span class="tag-chip">Webinar • 2027-01-21</span>
+            <h3>Build vs. Buy: Total Cost of Unified Aggregate Safety Reporting</h3>
+            <p style="font-size:0.9rem;flex:1">Live walkthrough comparing custom-built reporting pipelines against unified PV Reports and PV Publisher.</p>
+            <a href="../webinars/#webinar-reporting-2027" style="font-weight:700">Register</a>
+          </article>
+          <article class="card">
+            <span class="tag-chip">Event • 2027-03-16</span>
+            <h3>DIA Europe 2027 — Unified AI-Native Safety Showcase</h3>
+            <p style="font-size:0.9rem;flex:1">Book a 20-minute hands-on architecture session with RxLogix product leaders.</p>
+            <a href="../events/#evt-dia-europe-2027" style="font-weight:700">Book meeting</a>
+          </article>
+          <article class="card">
+            <span class="tag-chip">News • 2026-12-19</span>
+            <h3>RxLogix Releases PVOne.AI Governance Ledger 4.2 with Full Decision Replay</h3>
+            <p style="font-size:0.9rem;flex:1">New release records immutable suggestion-to-decision lineage across all 14 connected modules.</p>
+            <a href="../news/#news-pvone-v42" style="font-weight:700">Read announcement</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <div class="container closing-inner">
+        <div>
+          <h2>10分で全体像がわかる製品デモをご案内します</h2>
+          <p class="section-intro" style="margin-top:6px">関心のあるモジュールに合わせた個別デモをリクエストいただけます。</p>
+        </div>
+        <a class="btn btn-primary" href="../ja/request-a-demo/?source=homepage">デモを依頼</a>
+      </div>
+    </section>
+
+    <div id="brand-film-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="film-title">
+      <div class="modal-dialog">
+        <div class="modal-head">
+          <h2 id="film-title" style="margin:0;font-size:1.35rem">RxLogix Brand Film — Unified Safety Platform (60s)</h2>
+          <button type="button" class="btn btn-subtle btn-sm" data-close-modal>Close</button>
+        </div>
+        <div class="film-canvas">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span class="blueprint-pill" style="background:#E96D28;color:#FFFFFF;border:0">On-Demand Preview (No Autoplay)</span>
+            <span id="film-time" class="mono" style="font-size:0.88rem">00:00 / 01:00</span>
+          </div>
+          <div style="text-align:center;padding:12px 0">
+            <div style="font-size:1.45rem;font-weight:800;margin-bottom:6px">You discover medicines. We power drug safety.</div>
+            <div style="font-size:0.92rem;color:#DCE6F2">3 Core Products × 14 Connected Modules × 8 Domains × 1 Intelligence Layer</div>
+          </div>
+          <div id="film-caption-bar" class="film-caption-bar" aria-live="polite">[Captions ready] Press Play film to start captioned overview.</div>
+        </div>
+        <div class="film-controls" style="margin-bottom:16px">
+          <button type="button" id="film-play-toggle" class="btn btn-primary btn-sm">Play film</button>
+          <button type="button" id="film-caption-toggle" class="btn btn-secondary btn-sm" aria-pressed="true">Toggle captions</button>
+        </div>
+        <details class="expand-panel" open>
+          <summary>Full accessible transcript (always available if media cannot load)</summary>
+          <p style="font-size:0.88rem;margin:0">00:00 Every new medicine brings hope and global regulatory responsibility. 00:12 Legacy safety tools fragment case intake, aggregate reports, and signal detection. 00:24 RxLogix unifies 3 Core Products and 14 Connected Modules on one PV DataHub. 00:38 PVOne.AI accelerates coding and signal synthesis while qualified experts make every decision. 00:52 You discover medicines. We power drug safety.</p>
+        </details>
+      </div>
+    </div>
+  </main>
+  
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
+              <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><polygon points="16,2 29,9.5 29,22.5 16,30 3,22.5 3,9.5" fill="#172E48"/><polygon points="16,2 29,9.5 16,17 3,9.5" fill="#E96D28"/><polygon points="16,17 29,9.5 29,22.5 16,30" fill="#23456B"/><circle cx="16" cy="17" r="3.2" fill="#FFFFFF"/></svg>
+              <span style="font-size:1.3rem;font-weight:800;color:#FFFFFF"><span style="color:#E96D28">Rx</span>Logix</span>
+            </div>
+            <p style="color:#DCE6F2;font-size:0.9rem;margin-bottom:12px">医薬品を創るあなたへ。私たちは医薬品の安全性を支えます。</p>
+            <p style="font-size:0.82rem;color:#B4C6D9;margin:0" data-consent-status>Optional analytics: Inactive until accepted</p>
+          </div>
+          <div class="footer-col">
+            <h4>プラットフォーム</h4>
+            <ul>
+              <li><a href="../platform/">All 14 Connected Modules</a></li>
+              <li><a href="../platform/architecture/">Unified Architecture</a></li>
+              <li><a href="../solutions/">8 Safety Domains</a></li>
+              <li><a href="../pvone-ai/">PVOne.AI Governance</a></li>
+              <li><a href="../why-rxlogix/">Why RxLogix &amp; TCO</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>インタラクト</h4>
+            <ul>
+              <li><a href="../webinars/">Webinars &amp; Replays</a></li>
+              <li><a href="../case-studies/">Case Studies</a></li>
+              <li><a href="../events/">Events</a></li>
+              <li><a href="../podcasts/">Podcasts</a></li>
+              <li><a href="../site-search/">Site Search</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>企業情報・法務・安全性</h4>
+            <ul>
+              <li><a href="../contact/">お問い合わせ</a></li>
+              <li><a href="../careers/">採用情報</a></li>
+              <li><a href="../trust/">トラストセンター</a></li>
+              <li><a href="../privacy/">プライバシー設定</a></li>
+              <li><button type="button" class="footer-link-btn" data-open-modal="cookie-modal">Cookie設定</button></li>
+              <li><a href="../safety-reporting/">安全性情報の報告</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 RxLogix Corporation. All synthetic product screenshots contain zero patient or customer identifiers.</span>
+          <span><a href="../" style="color:#FFFFFF">English (Global)</a></span>
+        </div>
+      </div>
+    </footer>
+    <div id="cookie-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="cookie-modal-title">
+      <div class="modal-dialog">
+        <div class="modal-head">
+          <h2 id="cookie-modal-title" style="margin:0;font-size:1.35rem">Cookieおよびプライバシー設定</h2>
+          <button type="button" class="btn btn-subtle btn-sm" data-close-modal>閉じる</button>
+        </div>
+        <p>必須機能は常に動作します。任意の分析Cookieは明示的な同意があるまで有効化されず、いつでも撤回できます。</p>
+        <div class="alert-box"><strong data-consent-status>Optional analytics: Inactive until accepted</strong></div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <button type="button" class="btn btn-primary btn-sm" data-set-consent="accepted">任意Cookieを許可</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-set-consent="rejected">拒否（必須のみ）</button>
+          <button type="button" class="btn btn-subtle btn-sm" data-set-consent="withdrawn">同意を撤回</button>
+          <a class="btn btn-subtle btn-sm" href="../privacy/">詳細ポリシー</a>
+        </div>
+      </div>
+    </div>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>
